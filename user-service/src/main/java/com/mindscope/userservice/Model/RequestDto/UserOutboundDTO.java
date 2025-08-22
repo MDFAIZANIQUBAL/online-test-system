@@ -1,0 +1,16 @@
+package com.mindscope.userservice.Model.RequestDto;
+
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class UserOutboundDTO {
+    private int userId;
+    private String username;
+    private String email;
+    private String userType;  // from UsersType entity
+}
